@@ -4,3 +4,4 @@
 
 - [ ] Add content rendering (html) via graphql
 - [ ] Many to many relations
+- [ ] Support more jwt token algorithms
