@@ -3,4 +3,4 @@
 ## Features
 
 - [ ] Workspaces
-- [ ] Facetting
+- [ ] Faceting
