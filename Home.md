@@ -2,7 +2,7 @@
 
 ## Urgent bugs
 
-- [ ] Arguments not available on sub nodes
+- [x] Arguments not available on sub nodes
 
 ## Planned features
 
