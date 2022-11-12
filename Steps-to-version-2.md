@@ -9,7 +9,7 @@
 - [x] Add content rendering (html) via graphql
 - [x] Many to many relations
 - [x] Support more jwt token algorithms
-- [ ] Flexform support
+- [x] Flexform support
 
 ## Get real-life experiences
 
